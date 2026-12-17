@@ -1,0 +1,17 @@
+[project]
+name = "niplayground"
+version = "0.1.0"
+description = "Benchmarks for neuroimaging"
+readme = "README.md"
+authors = [
+    { name = "Kunaal Agarwal", email = "kunaal.agarwal1@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+niPlayground = "niplayground.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
