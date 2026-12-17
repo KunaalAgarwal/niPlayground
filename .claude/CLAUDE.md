@@ -1,0 +1,1 @@
+We are building a benchmark which can evaluate models and agent harnesses against neuroimaging tasks. The major categories of testing are workflow construction, security, error handling, optimizability, harnesses. 
